@@ -1,6 +1,6 @@
 ## 규칙
 - [그라운드 룰](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [커밋 & 브랜치 규칙]()
+- [커밋 & 브랜치 규칙](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EC%BB%A4%EB%B0%8B-&-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B7%9C%EC%B9%99)
 - [FE 코드 컨벤션]()
 - [BE 코드 컨벤션]()
 ## 회의록
