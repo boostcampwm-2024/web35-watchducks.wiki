@@ -6,8 +6,8 @@
 ## 회의록
 - [10/23 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
 - [10/28 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
-- [10/29 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-29-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
-- [10/30 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-30-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
+- [10/29 그룹 회의](https://excellent-way-4c6.notion.site/10-29-12e89a02523e80a081a0f39333722e29?pvs=4)
+- [10/30 그룹 회의](https://excellent-way-4c6.notion.site/10-30-12e89a02523e8003a796f13ee388494f?pvs=4)
 ## 스크럼 일지
 - [10/29 데일리 스크럼]()
 
