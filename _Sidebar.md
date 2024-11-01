@@ -17,7 +17,8 @@
 - [10/29 데일리 스크럼]()
 
 ## 개발 일지
-- 
+- [[공통] NCloud Server 구축](https://www.notion.so/NCloud-Server-NS-Log-db-Server-Proxy-Server-0ca5728c1e7044db82656fc31588882b?pvs=4)
+- [[] ]()
 
 ## 발표 자료
 - 
