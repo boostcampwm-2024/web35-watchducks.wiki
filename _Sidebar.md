@@ -19,9 +19,14 @@
 
 ## 개발 일지
 - [[공통] NCloud Server 구축](https://www.notion.so/NCloud-Server-NS-Log-db-Server-Proxy-Server-0ca5728c1e7044db82656fc31588882b?pvs=4)
-- [[공통] 테스트용 NameServer 프로토타입](https://www.notion.so/Name-Server-5d2cd9ab0b3a4e0cb580c86477f950cd?pvs=4)
+- [[BE: 공통] 테스트용 NameServer 프로토타입](https://www.notion.so/Name-Server-5d2cd9ab0b3a4e0cb580c86477f950cd?pvs=4)
 - [[공통] 서버 root 계정 비밀번호 제거](https://www.notion.so/root-8118502d0aa44ef094fe4e1b7b6cfd27?pvs=4)
-- [[공통] NameServer & ReverseProxyServer 프로토타입](https://www.notion.so/Reverse-Proxy-Server-e6ad312708f24251b0748e56a6cd32a0?pvs=4)
+- [[BE: 공통] 테스트용 NameServer & ReverseProxyServer 프로토타입](https://www.notion.so/Reverse-Proxy-Server-e6ad312708f24251b0748e56a6cd32a0?pvs=4)
+- [[공통] NCloud Server 다시 구축하기](https://www.notion.so/NCloud-Server-13489a02523e80b98946d2ecad7806da?pvs=4)
+- [[BE: 공통] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
+- [[공통] 원하는 하위 디렉토리만 pull하기](https://www.notion.so/pull-6ad7dbdaf9cf4395bac6e27c10285815?pvs=4)
+- [[FE: 성호] 프론트는 무슨 라이브러리를 쓸까?](https://www.notion.so/913018c09c5646338b93c3bb48756606?pvs=4)
+- [[BE: 공통] MySQL 도커 이미지 설정](https://www.notion.so/MySQL-72c287c027b64f0aada743061a5a021a?pvs=4)
 
 ## 발표 자료
 - [1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
