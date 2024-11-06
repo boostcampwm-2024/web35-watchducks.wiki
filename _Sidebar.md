@@ -27,6 +27,7 @@
 - [[공통] 원하는 하위 디렉토리만 pull하기](https://www.notion.so/pull-6ad7dbdaf9cf4395bac6e27c10285815?pvs=4)
 - [[FE: 성호] 프론트는 무슨 라이브러리를 쓸까?](https://www.notion.so/913018c09c5646338b93c3bb48756606?pvs=4)
 - [[BE: 공통] MySQL 도커 이미지 설정](https://www.notion.so/MySQL-72c287c027b64f0aada743061a5a021a?pvs=4)
+- [[BE: 공통] 네임서버 DB 연결 - SSH Tunneling](https://www.notion.so/DB-SSH-Tunneling-77c91be1292345afbf88f13d9fce14b9?pvs=4)
 
 ## 발표 자료
 - [1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
