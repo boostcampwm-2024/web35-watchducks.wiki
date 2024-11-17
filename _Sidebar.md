@@ -36,7 +36,7 @@
 
 ## 병우 개발 일지
 - [[BE: 병우] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
-- [[iptables를 이용한 포트 포워딩](https://www.notion.so/iptables-a9e3765403b140828d6c9b65f3aa2f6b?pvs=4)
+- [[BE: 병우] iptables를 이용한 포트 포워딩](https://www.notion.so/iptables-a9e3765403b140828d6c9b65f3aa2f6b?pvs=4)
 - [[BE: 병우] HTTPS(TLS) 도입](https://www.notion.so/HTTPS-TLS-a808307f0f3f42a180e8f7c78f8bd8f9?pvs=4)
 - [[BE: 병우] Clickhouse 톺아보기](https://www.notion.so/Clickhouse-07cc6bb3214d44918d2eb76dd247c5a5?pvs=4)
 
