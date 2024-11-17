@@ -17,7 +17,7 @@
 ## 스크럼 일지
 - [10/29 데일리 스크럼]()
 
-## 개발 일지
+## 공통 개발 일지
 - [[공통] NCloud Server 구축](https://www.notion.so/NCloud-Server-NS-Log-db-Server-Proxy-Server-0ca5728c1e7044db82656fc31588882b?pvs=4)
 - [[BE: 공통] 테스트용 NameServer 프로토타입](https://www.notion.so/Name-Server-5d2cd9ab0b3a4e0cb580c86477f950cd?pvs=4)
 - [[공통] 서버 root 계정 비밀번호 제거](https://www.notion.so/root-8118502d0aa44ef094fe4e1b7b6cfd27?pvs=4)
@@ -25,9 +25,31 @@
 - [[공통] NCloud Server 다시 구축하기](https://www.notion.so/NCloud-Server-13489a02523e80b98946d2ecad7806da?pvs=4)
 - [[BE: 공통] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
 - [[공통] 원하는 하위 디렉토리만 pull하기](https://www.notion.so/pull-6ad7dbdaf9cf4395bac6e27c10285815?pvs=4)
-- [[FE: 성호] 프론트는 무슨 라이브러리를 쓸까?](https://www.notion.so/913018c09c5646338b93c3bb48756606?pvs=4)
 - [[BE: 공통] MySQL 도커 이미지 설정](https://www.notion.so/MySQL-72c287c027b64f0aada743061a5a021a?pvs=4)
 - [[BE: 공통] SSH Tunneling으로 데이터베이스 보안 강화하기](https://www.notion.so/DB-SSH-Tunneling-77c91be1292345afbf88f13d9fce14b9?pvs=4)
+
+## 효림 개발 일지
+
+- [Proxy Server 구축](https://www.notion.so/Proxy-Server-faa55864ad8a4636a6f6313f4b91212f?pvs=21)
+- [Proxy Server Logging](https://www.notion.so/Proxy-Server-Logging-13b89a02523e80c5b96fd5ae499c1225?pvs=21)
+- [Proxy Server Log Database](https://www.notion.so/Proxy-Server-Log-Database-13b89a02523e80f9a52ec407527bd465?pvs=4)
+
+## 병우 개발 일지
+- [[BE: 병우] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
+- [[iptables를 이용한 포트 포워딩](https://www.notion.so/iptables-a9e3765403b140828d6c9b65f3aa2f6b?pvs=4)
+- [[BE: 병우] HTTPS(TLS) 도입](https://www.notion.so/HTTPS-TLS-a808307f0f3f42a180e8f7c78f8bd8f9?pvs=4)
+- [[BE: 병우] Clickhouse 톺아보기](https://www.notion.so/Clickhouse-07cc6bb3214d44918d2eb76dd247c5a5?pvs=4)
+
+## 성호 개발 일지
+- [[FE: 성호] 프론트는 무슨 라이브러리를 쓸까?](https://www.notion.so/913018c09c5646338b93c3bb48756606?pvs=4)
+- [[FE: 성호] useQuery vs useMutation](https://www.notion.so/useQuery-vs-useMutation-7b5ed34eb9bc4109a9af05a351ecfab5?pvs=21)
+- [[FE: 성호] 영역전개 : 아토믹패턴](https://www.notion.so/e6689dea3c804f9dadda43a941daae90?pvs=21)
+- [[FE: 성호] 수 많은 차트라이브러리 그 중에 그대를 만나](https://www.notion.so/3d711900f01b4740b7d247a7c1679fe0?pvs=21)
+
+## 상진 개발 일지
+- [[BE: 상진] NestJS 개발 환경 구축하기](https://www.notion.so/NestJS-7716a63e605b497ea260c9472c3ff1e5?pvs=4)
+- [[BE: 상진] NestJS 환경에 따른 TypeORM 설정 변경](https://www.notion.so/NestJS-TypeORM-7230297dd8304074b85bbc55c9e37897?pvs=4)
+- [[BE: 상진] 깃헙 액션 CI/CD 적용기](https://www.notion.so/CI-CD-6632245c32174ce9ab9626cdf56b4789?pvs=4)
 
 ## 발표 자료
 - [1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
