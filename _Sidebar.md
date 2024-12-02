@@ -1,9 +1,5 @@
 ## 소개
 - [프로젝트 개요 (위키 홈)](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki)
-- [팀원 소개](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
-- [그라운드 룰](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-
-## 팀 및 커뮤니티
 
 ## 릴리즈 노트
 
@@ -19,7 +15,6 @@
 - [[BE: 공통] SSH Tunneling으로 데이터베이스 보안 강화하기](https://www.notion.so/DB-SSH-Tunneling-77c91be1292345afbf88f13d9fce14b9?pvs=4)
 
 ## 효림 개발 일지
-
 - [Proxy Server 구축](https://www.notion.so/Proxy-Server-faa55864ad8a4636a6f6313f4b91212f?pvs=21)
 - [Proxy Server Logging](https://www.notion.so/Proxy-Server-Logging-13b89a02523e80c5b96fd5ae499c1225?pvs=21)
 - [Proxy Server Log Database](https://www.notion.so/Proxy-Server-Log-Database-13b89a02523e80f9a52ec407527bd465?pvs=4)
@@ -45,6 +40,13 @@
 
 ## API 문서
 
+## 팀 및 커뮤니티
+- [팀원 소개](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+- [그라운드 룰](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [커밋 & 브랜치 규칙](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EC%BB%A4%EB%B0%8B-&-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B7%9C%EC%B9%99)
+- [FE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/FE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [BE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 ## 회의록
 - [10/23 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
 - [10/28 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
@@ -53,11 +55,6 @@
 
 ## 스크럼 일지
 - [10/29 데일리 스크럼]()
-
-## 규칙
-- [커밋 & 브랜치 규칙](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EC%BB%A4%EB%B0%8B-&-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B7%9C%EC%B9%99)
-- [FE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/FE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [BE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 발표 자료
 - [1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
