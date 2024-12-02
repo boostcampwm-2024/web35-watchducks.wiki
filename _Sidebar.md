@@ -19,7 +19,13 @@
 - [[BE: 병우] iptables를 이용한 포트 포워딩](https://www.notion.so/iptables-a9e3765403b140828d6c9b65f3aa2f6b?pvs=4)
 - [[BE: 병우] HTTPS(TLS) 도입](https://www.notion.so/HTTPS-TLS-a808307f0f3f42a180e8f7c78f8bd8f9?pvs=4)
 
-### [데이터베이스와 가까워지기]()
+### [프론트 박사님의 개발일지]()
+- [[FE: 성호] 프론트는 무슨 라이브러리를 쓸까?](https://www.notion.so/913018c09c5646338b93c3bb48756606?pvs=4)
+- [[FE: 성호] useQuery vs useMutation](https://www.notion.so/useQuery-vs-useMutation-7b5ed34eb9bc4109a9af05a351ecfab5?pvs=21)
+- [[FE: 성호] 영역전개 : 아토믹패턴](https://www.notion.so/e6689dea3c804f9dadda43a941daae90?pvs=21)
+- [[FE: 성호] 수 많은 차트라이브러리 그 중에 그대를 만나](https://www.notion.so/3d711900f01b4740b7d247a7c1679fe0?pvs=21)
+
+### [데이터베이스와 가까워지기](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%99%80-%EA%B0%80%EA%B9%8C%EC%9B%8C%EC%A7%80%EA%B8%B0)
 - [[BE: 공통] MySQL 도커 이미지 설정](https://www.notion.so/MySQL-72c287c027b64f0aada743061a5a021a?pvs=4)
 - [[BE: 공통] SSH Tunneling으로 데이터베이스 보안 강화하기](https://www.notion.so/DB-SSH-Tunneling-77c91be1292345afbf88f13d9fce14b9?pvs=4)
 - [[BE: 병우] Clickhouse 톺아보기](https://www.notion.so/Clickhouse-07cc6bb3214d44918d2eb76dd247c5a5?pvs=4)
@@ -37,14 +43,8 @@
 - [[BE: 효림]프록시 서버 어떻게 리팩토링 해야할까?](https://excellent-way-4c6.notion.site/14889a02523e806c94d4ce02ea22bbeb?pvs=74)
 - [[BE: 효림]프록시 서버 어떻게 ‘잘’ 리팩토링 할까?](https://excellent-way-4c6.notion.site/14989a02523e8029a2d2d4348b88b483?pvs=74)
 
-### [프론트 박사님의 개발일지]()
-- [[FE: 성호] 프론트는 무슨 라이브러리를 쓸까?](https://www.notion.so/913018c09c5646338b93c3bb48756606?pvs=4)
-- [[FE: 성호] useQuery vs useMutation](https://www.notion.so/useQuery-vs-useMutation-7b5ed34eb9bc4109a9af05a351ecfab5?pvs=21)
-- [[FE: 성호] 영역전개 : 아토믹패턴](https://www.notion.so/e6689dea3c804f9dadda43a941daae90?pvs=21)
-- [[FE: 성호] 수 많은 차트라이브러리 그 중에 그대를 만나](https://www.notion.so/3d711900f01b4740b7d247a7c1679fe0?pvs=21)
-
 ### [부하테스트와 성능 개선에 도전!]()
-- [[BE: 상진] 트래픽 조회 API에 Redis로 캐싱 적용하기(https://excellent-way-4c6.notion.site/API-Redis-26cf556f578741379866bf2d75ebabed)
+- [[BE: 상진] 트래픽 조회 API에 Redis로 캐싱 적용하기](https://excellent-way-4c6.notion.site/API-Redis-26cf556f578741379866bf2d75ebabed)
 - [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
 
 ## 아키텍처 및 기술
