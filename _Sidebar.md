@@ -1,7 +1,9 @@
-## 소개
-- [프로젝트 개요 (위키 홈)](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki)
+## [Watchducks 소개](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki)
 
 ## 릴리즈 노트
+- [v.0.1.0]()
+- [v.0.2.0]()
+- [v.1.0.0]()
 
 ## 팀 및 커뮤니티
 - [팀원 소개](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
@@ -66,6 +68,8 @@
 
 ## 스크럼 일지
 - [10/29 데일리 스크럼]()
+
+## 그룹 회고
 
 ## 발표 자료
 - [1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
