@@ -22,14 +22,17 @@
 
 ## 개발 일지
 ### [우리의 로그시스템은 어떻게 구축해야할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%A1%9C%EA%B7%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B5%AC%EC%B6%95%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
+<details><summary>개발일지 펼쳐보기</summary>
+
+- [[BE: 공통] 테스트용 NameServer 프로토타입](https://www.notion.so/Name-Server-5d2cd9ab0b3a4e0cb580c86477f950cd?pvs=4)
+- [[BE: 공통] 테스트용 NameServer & ReverseProxyServer 프로토타입](https://www.notion.so/Reverse-Proxy-Server-e6ad312708f24251b0748e56a6cd32a0?pvs=4)
+</details>
 
 ### [개발 환경 어떻게 세팅해야 할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%84%B8%ED%8C%85%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C%3F)
 <details><summary>개발일지 펼쳐보기</summary>
 
 - [[공통] NCloud Server 구축](https://www.notion.so/NCloud-Server-NS-Log-db-Server-Proxy-Server-0ca5728c1e7044db82656fc31588882b?pvs=4)
-- [[BE: 공통] 테스트용 NameServer 프로토타입](https://www.notion.so/Name-Server-5d2cd9ab0b3a4e0cb580c86477f950cd?pvs=4)
 - [[공통] 서버 root 계정 비밀번호 제거](https://www.notion.so/root-8118502d0aa44ef094fe4e1b7b6cfd27?pvs=4)
-- [[BE: 공통] 테스트용 NameServer & ReverseProxyServer 프로토타입](https://www.notion.so/Reverse-Proxy-Server-e6ad312708f24251b0748e56a6cd32a0?pvs=4)
 - [[공통] NCloud Server 다시 구축하기](https://www.notion.so/NCloud-Server-13489a02523e80b98946d2ecad7806da?pvs=4)
 - [[공통] 원하는 하위 디렉토리만 pull하기](https://www.notion.so/pull-6ad7dbdaf9cf4395bac6e27c10285815?pvs=4)
 - [[BE: 상진] NestJS 개발 환경 구축하기](https://www.notion.so/NestJS-7716a63e605b497ea260c9472c3ff1e5?pvs=4)
