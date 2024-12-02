@@ -25,6 +25,7 @@
 
 ### [개발 환경 어떻게 세팅해야 할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%84%B8%ED%8C%85%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C%3F)
 <details><summary>개발일지 펼쳐보기</summary>
+
 - [[공통] NCloud Server 구축](https://www.notion.so/NCloud-Server-NS-Log-db-Server-Proxy-Server-0ca5728c1e7044db82656fc31588882b?pvs=4)
 - [[BE: 공통] 테스트용 NameServer 프로토타입](https://www.notion.so/Name-Server-5d2cd9ab0b3a4e0cb580c86477f950cd?pvs=4)
 - [[공통] 서버 root 계정 비밀번호 제거](https://www.notion.so/root-8118502d0aa44ef094fe4e1b7b6cfd27?pvs=4)
@@ -40,6 +41,7 @@
 
 ### [프론트 박사님의 개발일지](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EB%B0%95%EC%82%AC%EB%8B%98%EC%9D%98-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 <details><summary>개발일지 펼쳐보기</summary>
+
 - [[FE: 성호] 프론트는 무슨 라이브러리를 쓸까?](https://www.notion.so/913018c09c5646338b93c3bb48756606?pvs=4)
 - [[FE: 성호] useQuery vs useMutation](https://www.notion.so/useQuery-vs-useMutation-7b5ed34eb9bc4109a9af05a351ecfab5?pvs=21)
 - [[FE: 성호] 영역전개 : 아토믹패턴](https://www.notion.so/e6689dea3c804f9dadda43a941daae90?pvs=21)
@@ -48,6 +50,7 @@
 
 ### [데이터베이스와 가까워지기](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%99%80-%EA%B0%80%EA%B9%8C%EC%9B%8C%EC%A7%80%EA%B8%B0)
 <details><summary>개발일지 펼쳐보기</summary>
+
 - [[BE: 공통] MySQL 도커 이미지 설정](https://www.notion.so/MySQL-72c287c027b64f0aada743061a5a021a?pvs=4)
 - [[BE: 공통] SSH Tunneling으로 데이터베이스 보안 강화하기](https://www.notion.so/DB-SSH-Tunneling-77c91be1292345afbf88f13d9fce14b9?pvs=4)
 - [[BE: 병우] Clickhouse 톺아보기](https://www.notion.so/Clickhouse-07cc6bb3214d44918d2eb76dd247c5a5?pvs=4)
@@ -57,12 +60,14 @@
 
 ### [네임서버, 어떻게 만들어야 할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%84%A4%EC%9E%84%EC%84%9C%EB%B2%84,-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%95%BC-%ED%95%A0%EA%B9%8C%3F)
 <details><summary>개발일지 펼쳐보기</summary>
+
 - [[BE: 병우] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
 - [[BE: 공통] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
 </details>
 
 ### [프록시 서버, 그거 어떻게 동작해야 하는데?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%ED%94%84%EB%A1%9D%EC%8B%9C-%EC%84%9C%EB%B2%84,-%EA%B7%B8%EA%B1%B0-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94%EB%8D%B0%3F)
 <details><summary>개발일지 펼쳐보기</summary>
+
 - [[BE: 효림]Proxy Server 구축](https://www.notion.so/Proxy-Server-faa55864ad8a4636a6f6313f4b91212f?pvs=21)
 - [[BE: 효림]Proxy Server Logging](https://www.notion.so/Proxy-Server-Logging-13b89a02523e80c5b96fd5ae499c1225?pvs=21)
 - [[BE: 효림]Proxy Server Log Database](https://www.notion.so/Proxy-Server-Log-Database-13b89a02523e80f9a52ec407527bd465?pvs=4)
@@ -72,6 +77,7 @@
 
 ### [부하테스트와 성능 개선에 도전!](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EC%97%90-%EB%8F%84%EC%A0%84!)
 <details><summary>개발일지 펼쳐보기</summary>
+
 - [[BE: 상진] 트래픽 조회 API에 Redis로 캐싱 적용하기](https://excellent-way-4c6.notion.site/API-Redis-26cf556f578741379866bf2d75ebabed)
 - [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
 </details>
