@@ -86,18 +86,79 @@
 </details>
 
 ## 회의록
+<details>
+<summary>1주차</summary>
+
 - [10/23 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
 - [10/28 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
 - [10/29 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-29-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
 - [10/30 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-30-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
+</details>
+
+<details>
+<summary>2주차</summary>
+</details>
+
+
+<details>
+<summary>3주차</summary>
+</details>
+
+
+<details>
+<summary>4주차</summary>
+</details>
+
+
+<details>
+<summary>5주차</summary>
+</details>
+
+<details>
+<summary>6주차</summary>
+</details>
+
+
 
 ## 스크럼 일지
-- [10/29 데일리 스크럼]()
+
+<details>
+<summary>1주차</summary>
+
+</details>
+
+<details>
+<summary>2주차</summary>
+</details>
+
+
+<details>
+<summary>3주차</summary>
+</details>
+
+
+<details>
+<summary>4주차</summary>
+</details>
+
+
+<details>
+<summary>5주차</summary>
+</details>
+
+<details>
+<summary>6주차</summary>
+</details>
 
 ## 그룹 회고
 
 ## 발표 자료
 - [1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
+- [2주차: 발표자료](https://excellent-way-4c6.notion.site/2-13789a02523e80d0a0ebc7e5169005b6?pvs=74)
+- [3주차: 발표자료](https://excellent-way-4c6.notion.site/3-13e89a02523e80ae8a66f3c0fca95714?pvs=74)
+- [4주차: 발표자료](https://excellent-way-4c6.notion.site/4-14589a02523e80c78000d162dc643e87?pvs=74)
+- [5주차: 발표자료](https://excellent-way-4c6.notion.site/5-2473de0c17fc446fb39d4f1731767847?pvs=74)
+- [6주차: 최종 발표]
 
 ## 멘토링 일지
 - [1주차 공통 멘토링](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
