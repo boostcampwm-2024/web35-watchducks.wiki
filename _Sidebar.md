@@ -26,7 +26,7 @@
 - [[BE: 효림] Clickhouse async insert 적용기](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
 - [[BE: 상진] ClickHouse DAU(아님)테이블 만들고 NameServer에서 갱신하기](https://excellent-way-4c6.notion.site/ClickHouse-DAU-NameServer-f02ed3f11652435e9210011c15a224ba?pvs=74)
 
-### [네임서버, 어떻게 만들어야 할까?]()
+### [네임서버, 어떻게 만들어야 할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%84%A4%EC%9E%84%EC%84%9C%EB%B2%84,-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%95%BC-%ED%95%A0%EA%B9%8C%3F)
 - [[BE: 병우] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
 - [[BE: 공통] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
 
