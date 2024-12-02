@@ -1,5 +1,3 @@
-## [Watchducks 소개](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki)
-
 ## 📒 릴리즈 노트
 - [v.0.1.0]()
 - [v.0.2.0]()
