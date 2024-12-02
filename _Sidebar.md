@@ -1,6 +1,6 @@
 ## [Watchducks 소개](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki)
 
-## 🗒️ 릴리즈 노트
+## 📒 릴리즈 노트
 - [v.0.1.0]()
 - [v.0.2.0]()
 - [v.1.0.0]()
@@ -16,11 +16,11 @@
 - [BE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 </details>
 
-## 아키텍처 및 기술
+## ⚒️ 아키텍처 및 기술
 
-## API 문서
+## 📃 API 문서
 
-## 개발 일지
+## 📚 개발 일지
 ### [우리의 로그시스템은 어떻게 구축해야할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%A1%9C%EA%B7%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B5%AC%EC%B6%95%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
 <details><summary>개발일지 펼쳐보기</summary>
 
@@ -85,7 +85,7 @@
 - [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
 </details>
 
-## 회의록
+## 📝 회의록
 <details>
 <summary>1주차</summary>
 
@@ -120,7 +120,7 @@
 
 
 
-## 스크럼 일지
+## 📆 스크럼 일지
 
 <details>
 <summary>1주차</summary>
@@ -150,9 +150,9 @@
 <summary>6주차</summary>
 </details>
 
-## 그룹 회고
+## 🔍 그룹 회고
 
-## 발표 자료
+## 📢 발표 자료
 - [1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
 - [2주차: 발표자료](https://excellent-way-4c6.notion.site/2-13789a02523e80d0a0ebc7e5169005b6?pvs=74)
 - [3주차: 발표자료](https://excellent-way-4c6.notion.site/3-13e89a02523e80ae8a66f3c0fca95714?pvs=74)
@@ -160,5 +160,5 @@
 - [5주차: 발표자료](https://excellent-way-4c6.notion.site/5-2473de0c17fc446fb39d4f1731767847?pvs=74)
 - [6주차: 최종 발표]
 
-## 멘토링 일지
+## ✉️ 멘토링 일지
 - [1주차 공통 멘토링](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
