@@ -16,6 +16,7 @@
 - [[BE: 공통] SSH Tunneling으로 데이터베이스 보안 강화하기](https://www.notion.so/DB-SSH-Tunneling-77c91be1292345afbf88f13d9fce14b9?pvs=4)
 
 ## 효림 개발 일지
+### [프록시 서버, 그거 어떻게 동작해야 하는데?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%ED%94%84%EB%A1%9D%EC%8B%9C-%EC%84%9C%EB%B2%84,-%EA%B7%B8%EA%B1%B0-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94%EB%8D%B0%3F)
 - [Proxy Server 구축](https://www.notion.so/Proxy-Server-faa55864ad8a4636a6f6313f4b91212f?pvs=21)
 - [Proxy Server Logging](https://www.notion.so/Proxy-Server-Logging-13b89a02523e80c5b96fd5ae499c1225?pvs=21)
 - [Proxy Server Log Database](https://www.notion.so/Proxy-Server-Log-Database-13b89a02523e80f9a52ec407527bd465?pvs=4)
