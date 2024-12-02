@@ -12,6 +12,10 @@
 - [FE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/FE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [BE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
+## 아키텍처 및 기술
+
+## API 문서
+
 ## 개발 일지
 ### [우리의 로그시스템은 어떻게 구축해야할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%A1%9C%EA%B7%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B5%AC%EC%B6%95%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
 
@@ -55,10 +59,6 @@
 ### [부하테스트와 성능 개선에 도전!](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EC%97%90-%EB%8F%84%EC%A0%84!)
 - [[BE: 상진] 트래픽 조회 API에 Redis로 캐싱 적용하기](https://excellent-way-4c6.notion.site/API-Redis-26cf556f578741379866bf2d75ebabed)
 - [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
-
-## 아키텍처 및 기술
-
-## API 문서
 
 ## 회의록
 - [10/23 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
