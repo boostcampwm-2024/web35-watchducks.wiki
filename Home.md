@@ -13,3 +13,12 @@
 자신의 프로젝트는 물론, 다양한 캠퍼들의 프로젝트 현황을 비교·분석할 수 있습니다. 또한, 기수별 프로젝트 현황을 제공해 부스트캠프의 역사를 기록합니다.
 
 ## Watchducks의 차별점
+
+
+## 사용 가이드
+
+
+## Community & Support
+Notion: 
+Contact: watchducks35@gmail.com or send github issue
+Update: 2024-12-03
