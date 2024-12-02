@@ -1,16 +1,20 @@
 ## [Watchducks 소개](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki)
 
-## 릴리즈 노트
+## 🗒️ 릴리즈 노트
 - [v.0.1.0]()
 - [v.0.2.0]()
 - [v.1.0.0]()
 
-## 팀 및 커뮤니티
+## 🧑‍🧑‍🧒‍🧒 팀 및 커뮤니티
+<details>
+<summary><a href="https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D">우리들의 협업 방식</a></summary>
+
 - [팀원 소개](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [그라운드 룰](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [커밋 & 브랜치 규칙](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EC%BB%A4%EB%B0%8B-&-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B7%9C%EC%B9%99)
 - [FE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/FE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [BE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+</details>
 
 ## 아키텍처 및 기술
 
