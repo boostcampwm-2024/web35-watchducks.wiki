@@ -19,7 +19,7 @@
 - [[BE: 병우] iptables를 이용한 포트 포워딩](https://www.notion.so/iptables-a9e3765403b140828d6c9b65f3aa2f6b?pvs=4)
 - [[BE: 병우] HTTPS(TLS) 도입](https://www.notion.so/HTTPS-TLS-a808307f0f3f42a180e8f7c78f8bd8f9?pvs=4)
 
-### [프론트 박사님의 개발일지]()
+### [프론트 박사님의 개발일지](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EB%B0%95%EC%82%AC%EB%8B%98%EC%9D%98-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - [[FE: 성호] 프론트는 무슨 라이브러리를 쓸까?](https://www.notion.so/913018c09c5646338b93c3bb48756606?pvs=4)
 - [[FE: 성호] useQuery vs useMutation](https://www.notion.so/useQuery-vs-useMutation-7b5ed34eb9bc4109a9af05a351ecfab5?pvs=21)
 - [[FE: 성호] 영역전개 : 아토믹패턴](https://www.notion.so/e6689dea3c804f9dadda43a941daae90?pvs=21)
