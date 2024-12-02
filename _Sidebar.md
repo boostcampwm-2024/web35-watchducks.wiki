@@ -43,7 +43,7 @@
 - [[BE: 효림]프록시 서버 어떻게 리팩토링 해야할까?](https://excellent-way-4c6.notion.site/14889a02523e806c94d4ce02ea22bbeb?pvs=74)
 - [[BE: 효림]프록시 서버 어떻게 ‘잘’ 리팩토링 할까?](https://excellent-way-4c6.notion.site/14989a02523e8029a2d2d4348b88b483?pvs=74)
 
-### [부하테스트와 성능 개선에 도전!]()
+### [부하테스트와 성능 개선에 도전!](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EC%97%90-%EB%8F%84%EC%A0%84!)
 - [[BE: 상진] 트래픽 조회 API에 Redis로 캐싱 적용하기](https://excellent-way-4c6.notion.site/API-Redis-26cf556f578741379866bf2d75ebabed)
 - [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
 
