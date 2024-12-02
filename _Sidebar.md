@@ -3,19 +3,9 @@
 - [팀원 소개](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [그라운드 룰](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-## 규칙
-- [커밋 & 브랜치 규칙](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EC%BB%A4%EB%B0%8B-&-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B7%9C%EC%B9%99)
-- [FE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/FE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [BE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+## 팀 및 커뮤니티
 
-## 회의록
-- [10/23 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
-- [10/28 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
-- [10/29 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-29-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
-- [10/30 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-30-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
-
-## 스크럼 일지
-- [10/29 데일리 스크럼]()
+## 릴리즈 노트
 
 ## 공통 개발 일지
 - [[공통] NCloud Server 구축](https://www.notion.so/NCloud-Server-NS-Log-db-Server-Proxy-Server-0ca5728c1e7044db82656fc31588882b?pvs=4)
@@ -50,6 +40,24 @@
 - [[BE: 상진] NestJS 개발 환경 구축하기](https://www.notion.so/NestJS-7716a63e605b497ea260c9472c3ff1e5?pvs=4)
 - [[BE: 상진] NestJS 환경에 따른 TypeORM 설정 변경](https://www.notion.so/NestJS-TypeORM-7230297dd8304074b85bbc55c9e37897?pvs=4)
 - [[BE: 상진] 깃헙 액션 CI/CD 적용기](https://www.notion.so/CI-CD-6632245c32174ce9ab9626cdf56b4789?pvs=4)
+
+## 아키텍처 및 기술
+
+## API 문서
+
+## 회의록
+- [10/23 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
+- [10/28 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
+- [10/29 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-29-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
+- [10/30 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-30-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
+
+## 스크럼 일지
+- [10/29 데일리 스크럼]()
+
+## 규칙
+- [커밋 & 브랜치 규칙](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/%EC%BB%A4%EB%B0%8B-&-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B7%9C%EC%B9%99)
+- [FE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/FE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [BE 코드 컨벤션](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 발표 자료
 - [1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
