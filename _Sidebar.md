@@ -69,7 +69,7 @@
 ### [부하테스트와 성능 개선에 도전!](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EC%97%90-%EB%8F%84%EC%A0%84!)
 <details><summary>개발일지 펼쳐보기</summary>
 
-- [[BE: 상진] Redis와 커스텀 인터셉터로 캐싱하기](https://excellent-way-4c6.notion.site/API-Redis-26cf556f578741379866bf2d75ebabed)
+- [[BE: 상진] 트래픽 조회 API에 Redis로 캐싱 적용하기](https://excellent-way-4c6.notion.site/API-Redis-26cf556f578741379866bf2d75ebabed)
 - [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
 </details>
 
@@ -226,10 +226,15 @@
 
 
 ## 📢 발표 자료
-[1️⃣ 1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
-[2️⃣ 2주차: 발표자료](https://excellent-way-4c6.notion.site/2-13789a02523e80d0a0ebc7e5169005b6?pvs=74)
-[3️⃣ 3주차: 발표자료](https://excellent-way-4c6.notion.site/3-13e89a02523e80ae8a66f3c0fca95714?pvs=74)
-[4️⃣ 4주차: 발표자료](https://excellent-way-4c6.notion.site/4-14589a02523e80c78000d162dc643e87?pvs=74)
-[5️⃣ 5주차: 발표자료](https://excellent-way-4c6.notion.site/5-2473de0c17fc446fb39d4f1731767847?pvs=74)
-[6️⃣ 6주차: 최종 발표]
+[1️⃣ 1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e)
+
+[2️⃣ 2주차: 발표자료](https://excellent-way-4c6.notion.site/2-13789a02523e80d0a0ebc7e5169005b6)
+
+[3️⃣ 3주차: 발표자료](https://excellent-way-4c6.notion.site/3-13e89a02523e80ae8a66f3c0fca95714?)
+
+[4️⃣ 4주차: 발표자료](https://excellent-way-4c6.notion.site/4-14589a02523e80c78000d162dc643e87)
+
+[5️⃣ 5주차: 발표자료](https://excellent-way-4c6.notion.site/5-2473de0c17fc446fb39d4f1731767847)
+
+[6️⃣ 6주차: 최종 발표](https://excellent-way-4c6.notion.site/3914fee4cc764d91b760f7989ade88ac)
 
