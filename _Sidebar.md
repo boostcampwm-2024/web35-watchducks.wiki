@@ -4,6 +4,8 @@
 
 [사용 가이드](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
+[FAQ](https://github.com/boostcampwm-2024/web35-watchducks/wiki/FAQ)
+
 ## 📚 개발 일지
 ### [우리의 로그시스템은 어떻게 구축해야할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%A1%9C%EA%B7%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B5%AC%EC%B6%95%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
 <details><summary>개발일지 펼쳐보기</summary>
