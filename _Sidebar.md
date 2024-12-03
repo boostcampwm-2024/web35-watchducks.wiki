@@ -175,36 +175,7 @@
 
 <details>
 <summary><h3>📝 그룹 회고</h3></summary>
-
-  <details>
-    <summary>1주차</summary>
-    <ul>
-      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/23 그룹 회의</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/28 그룹 회의</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-29-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/29 그룹 회의</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-30-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/30 그룹 회의</a></li>
-    </ul>
-  </details>
-
-  <details>
-    <summary>2주차</summary>
-  </details>
-
-  <details>
-    <summary>3주차</summary>
-  </details>
-
-  <details>
-    <summary>4주차</summary>
-  </details>
-
-  <details>
-    <summary>5주차</summary>
-  </details>
-
-  <details>
-    <summary>6주차</summary>
-  </details>
+<li><a href="https://excellent-way-4c6.notion.site/1e4600582f964730a46805297045afe1">그룹회고</a></li>
   
 </details>
 
