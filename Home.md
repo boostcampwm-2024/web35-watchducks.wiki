@@ -17,6 +17,24 @@
 
 ## 🔍 아키텍처 및 핵심 기능
 
+### 📈 동작 원리 흐름도
+
+<img src="https://github.com/user-attachments/assets/bcb7db30-087a-495f-bb74-3e59e75ca813" width="800" alt="WatchDucks Flow">
+
+### 📈 시퀀스 다이어그램
+
+<img src="https://github.com/user-attachments/assets/69c5444f-c4e0-4639-afb2-892e57170961" width="800" alt="WatchDucks Sequence Diagram">
+
+#### 용어 설명
+
+`🏛️ Client` : ‘WatchDucks‘서비스를 이용하는 고객이자 Provider Server의 소유자<br/>
+`👨 User` : Client의 Provider Server에 요청을 보내는 사용자
+
+<br>
+
+[Watchducks의 동작을 더 알아보고 싶다면?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-Watchducks-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%82%98%3F)
+
+<br>
 ## 🛠️ 기술적 도전 및 핵심 경험
 | 제목 | 바로가기 |
 |------|----------|
