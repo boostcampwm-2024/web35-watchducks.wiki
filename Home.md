@@ -32,7 +32,7 @@
 
 <br>
 
-[Watchducks의 동작을 더 알아보고 싶다면?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-Watchducks-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%82%98%3F)
+[🔍 Watchducks의 동작을 더 알아보고 싶다면?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-Watchducks-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%82%98%3F)
 
 <br>
 
