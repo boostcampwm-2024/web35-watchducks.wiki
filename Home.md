@@ -24,17 +24,4 @@ https://watchducks.site에 접속합니다.
 ### 주의 사항
 
 
-## 개요
-- [팀 소개]()
-- [시스템 아키텍처]()
 
-
-## ☎️ Community & Support
-Notion: [팀 노션 링크](https://excellent-way-4c6.notion.site/WatchDucks-12889a02523e8000b0b3e0ab606de1d0?pvs=74)
-<br> 
-Contact: watchducks35@gmail.com or send github issue
-<br>
-Update: 2024-12-03
-***
-> 
-***
