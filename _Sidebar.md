@@ -51,6 +51,7 @@
 - [[BE: 병우] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
 - [[BE: 공통] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
 - [[BE: 상진] DAU테이블 만들고 NameServer에서 갱신하기(Deprecated)](https://excellent-way-4c6.notion.site/DAU-NameServer-Deprecated-f02ed3f11652435e9210011c15a224ba?pvs=4)
+- [[BE: 전체] 네임서버가 프록시서버에게.. 살아있니?](https://excellent-way-4c6.notion.site/70cbbebfdfe64daeb886e05708e13911?pvs=4)
 
 </details>
 
