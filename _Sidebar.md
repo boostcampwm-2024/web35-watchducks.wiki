@@ -1,10 +1,10 @@
 
 ## ⚒️ 아키텍처 및 기술
-[Watchducks, 어떻게 동작하나?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-Watchducks-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%82%98%3F)
+[🥁 Watchducks, 어떻게 동작하나?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-Watchducks-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%82%98%3F)
 
-[사용 가이드](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
+[🖋️ 사용 가이드](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
-[FAQ](https://github.com/boostcampwm-2024/web35-watchducks/wiki/FAQ)
+[❓FAQ](https://github.com/boostcampwm-2024/web35-watchducks/wiki/FAQ)
 
 ## 📚 개발 일지
 ### [우리의 로그시스템은 어떻게 구축해야할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%A1%9C%EA%B7%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B5%AC%EC%B6%95%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
@@ -226,10 +226,10 @@
 
 
 ## 📢 발표 자료
-- [1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
-- [2주차: 발표자료](https://excellent-way-4c6.notion.site/2-13789a02523e80d0a0ebc7e5169005b6?pvs=74)
-- [3주차: 발표자료](https://excellent-way-4c6.notion.site/3-13e89a02523e80ae8a66f3c0fca95714?pvs=74)
-- [4주차: 발표자료](https://excellent-way-4c6.notion.site/4-14589a02523e80c78000d162dc643e87?pvs=74)
-- [5주차: 발표자료](https://excellent-way-4c6.notion.site/5-2473de0c17fc446fb39d4f1731767847?pvs=74)
-- [6주차: 최종 발표]
+[1️⃣ 1주차: 기획 현황](https://www.notion.so/1-38cbfc758fb34d1e99c3b307715e621e?pvs=25)
+[2️⃣ 2주차: 발표자료](https://excellent-way-4c6.notion.site/2-13789a02523e80d0a0ebc7e5169005b6?pvs=74)
+[3️⃣ 3주차: 발표자료](https://excellent-way-4c6.notion.site/3-13e89a02523e80ae8a66f3c0fca95714?pvs=74)
+[4️⃣ 4주차: 발표자료](https://excellent-way-4c6.notion.site/4-14589a02523e80c78000d162dc643e87?pvs=74)
+[5️⃣ 5주차: 발표자료](https://excellent-way-4c6.notion.site/5-2473de0c17fc446fb39d4f1731767847?pvs=74)
+[6️⃣ 6주차: 최종 발표]
 
