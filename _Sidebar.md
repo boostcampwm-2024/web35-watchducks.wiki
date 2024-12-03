@@ -66,7 +66,7 @@
 - [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
 </details>
 
-## 📝 회의록
+## 📝 문서
 <details>
 <summary>1주차</summary>
 
@@ -98,40 +98,6 @@
 <details>
 <summary>6주차</summary>
 </details>
-
-
-
-## 📆 스크럼 일지
-
-<details>
-<summary>1주차</summary>
-
-</details>
-
-<details>
-<summary>2주차</summary>
-</details>
-
-
-<details>
-<summary>3주차</summary>
-</details>
-
-
-<details>
-<summary>4주차</summary>
-</details>
-
-
-<details>
-<summary>5주차</summary>
-</details>
-
-<details>
-<summary>6주차</summary>
-</details>
-
-## 🔍 그룹 회고
 
 ## 📒 릴리즈 노트
 - [v.0.1.0]()
