@@ -67,37 +67,111 @@
 - [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
 </details>
 
-## 📝 문서
-<details>
-<summary>1주차</summary>
+## 문서 보관함
 
-- [10/23 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
-- [10/28 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
-- [10/29 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-29-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
-- [10/30 그룹 회의](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-30-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98)
+<details>
+<summary><h3>📝 회의록</h3></summary>
+
+  <details>
+    <summary>1주차</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/23 그룹 회의</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/28 그룹 회의</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-29-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/29 그룹 회의</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-30-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/30 그룹 회의</a></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>2주차</summary>
+  </details>
+
+  <details>
+    <summary>3주차</summary>
+  </details>
+
+  <details>
+    <summary>4주차</summary>
+  </details>
+
+  <details>
+    <summary>5주차</summary>
+  </details>
+
+  <details>
+    <summary>6주차</summary>
+  </details>
+  
 </details>
 
 <details>
-<summary>2주차</summary>
+<summary><h3>📝 데일리 스크럼</h3></summary>
+
+  <details>
+    <summary>1주차</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/23 그룹 회의</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/28 그룹 회의</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-29-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/29 그룹 회의</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-30-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/30 그룹 회의</a></li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>2주차</summary>
+  </details>
+
+  <details>
+    <summary>3주차</summary>
+  </details>
+
+  <details>
+    <summary>4주차</summary>
+  </details>
+
+  <details>
+    <summary>5주차</summary>
+  </details>
+
+  <details>
+    <summary>6주차</summary>
+  </details>
+  
 </details>
 
-
 <details>
-<summary>3주차</summary>
-</details>
+<summary><h3>📝 그룹 회고</h3></summary>
 
+  <details>
+    <summary>1주차</summary>
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/23 그룹 회의</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/28 그룹 회의</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-29-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/29 그룹 회의</a></li>
+      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-30-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/30 그룹 회의</a></li>
+    </ul>
+  </details>
 
-<details>
-<summary>4주차</summary>
-</details>
+  <details>
+    <summary>2주차</summary>
+  </details>
 
+  <details>
+    <summary>3주차</summary>
+  </details>
 
-<details>
-<summary>5주차</summary>
-</details>
+  <details>
+    <summary>4주차</summary>
+  </details>
 
-<details>
-<summary>6주차</summary>
+  <details>
+    <summary>5주차</summary>
+  </details>
+
+  <details>
+    <summary>6주차</summary>
+  </details>
+  
 </details>
 
 ## 📒 릴리즈 노트
