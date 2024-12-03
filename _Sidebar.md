@@ -174,13 +174,15 @@
 
 <details>
 <summary><h3>📝 그룹 회고</h3></summary>
-<li><a href="https://excellent-way-4c6.notion.site/1e4600582f964730a46805297045afe1">그룹회고</a></li>
+<li><a href="https://github.com/boostcampwm-2024/web35-watchducks/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0">1주차 그룹회고</a></li>
   
 </details>
 
 <details>
 <summary><h3>📝 멘토링 일지</h3></summary>
+
 - [1주차 공통 멘토링](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+
 </details>
 
 ## 📒 릴리즈 노트
