@@ -41,7 +41,7 @@
 - [[BE: 공통] MySQL 도커 이미지 설정](https://www.notion.so/MySQL-72c287c027b64f0aada743061a5a021a)
 - [[BE: 병우] Clickhouse 톺아보기](https://www.notion.so/Clickhouse-07cc6bb3214d44918d2eb76dd247c5a5)
 - [[BE: 효림] Clickhouse async insert 적용기](https://excellent-way-4c6.notion.site/Clickhouse-async-insert-14b89a02523e8031acb5d5c4828b1ddd)
-- [[BE: 상진] ClickHouse DAU(아님)테이블 만들고 NameServer에서 갱신하기](https://excellent-way-4c6.notion.site/ClickHouse-DAU-NameServer-f02ed3f11652435e9210011c15a224ba?pvs=74)
+- [[BE: 상진] DAU테이블 만들고 NameServer에서 갱신하기(Deprecated)](https://excellent-way-4c6.notion.site/DAU-NameServer-Deprecated-f02ed3f11652435e9210011c15a224ba)
 - [[BE: 공통] SSH Tunneling으로 데이터베이스 보안 강화하기 (Deprecated)](https://www.notion.so/DB-SSH-Tunneling-77c91be1292345afbf88f13d9fce14b9)
 </details>
 
