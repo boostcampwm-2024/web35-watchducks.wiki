@@ -50,6 +50,8 @@
 
 - [[BE: 병우] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
 - [[BE: 공통] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
+- [[BE: 상진] DAU테이블 만들고 NameServer에서 갱신하기(Deprecated)](https://excellent-way-4c6.notion.site/DAU-NameServer-Deprecated-f02ed3f11652435e9210011c15a224ba?pvs=4)
+
 </details>
 
 ### [프록시 서버, 그거 어떻게 동작해야 하는데?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%ED%94%84%EB%A1%9D%EC%8B%9C-%EC%84%9C%EB%B2%84,-%EA%B7%B8%EA%B1%B0-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94%EB%8D%B0%3F)
