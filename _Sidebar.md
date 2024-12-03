@@ -184,6 +184,7 @@
 <summary><h3>📝 멘토링 일지</h3></summary>
 
 - [1주차 공통 멘토링](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+- [2주차 공통 멘토링](https://github.com/boostcampwm-2024/web35-watchducks/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B3%B5%ED%86%B5-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 </details>
 
