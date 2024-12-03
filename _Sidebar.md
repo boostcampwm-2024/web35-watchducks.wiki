@@ -89,22 +89,46 @@
 
   <details>
     <summary>2주차</summary>
+    <ul>
+      <li><a href="https://excellent-way-4c6.notion.site/11-4-901f9c17c1ee49a4a9c6f2643304ca3b">11/04 그룹 회의</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-6-930d09dea9334034bfcb3c9d1be6bf7f">11/06 그룹 회의</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-7-BE-59b97c3d04914ed0bf1c35f690e76d31?pvs=74">11/07 그룹 회의</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>3주차</summary>
+    <ul>
+      <li><a href="https://excellent-way-4c6.notion.site/11-11-13a89a02523e80aab949c4085888bd44">11/11 그룹 회의</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-12-ad3efba0e06e46a9bc424911e3f7a4da?pvs=74">11/12 그룹 회의</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>4주차</summary>
+    <ul>
+      <li><a href="https://excellent-way-4c6.notion.site/11-18-91fa71a2d71741efa95dad6ca81c0554">11/18 그룹 회의</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-22-7d79146140cf490289e0432bb887b66f?pvs=74">11/22 그룹 회의</a></li>
+    </ul>
   </details>
 
   <details>
     <summary>5주차</summary>
+   <ul>
+      <li><a href="https://excellent-way-4c6.notion.site/11-25-98aed9a9fd294eb8b9541f6aa6d65fbb">11/25 그룹 회의</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-26-5e5079165c1d4bc483f56b7341505e3c">11/26 그룹 회의</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-27-14b89a02523e806aab2dffc512cb6b30">11/27 그룹 회의</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-28-463d4a81770c4822897cd839c8343c06">11/28 그룹 회의</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-29-edeaaf6b81064a158d14da828ae8a16f">11/29 그룹 회의</a></li>
+ </ul>
   </details>
 
   <details>
     <summary>6주차</summary>
+   <ul>
+      <li><a href="https://excellent-way-4c6.notion.site/12-2-094d0194bf2d4954894a7d6991717c88">12/02 그룹 회의</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/12-3-a771137c5ef54cd5b17dcdb978b73fa2?pvs=74">12/03 그룹 회의</a></li>
+ </ul>
   </details>
   
 </details>
@@ -189,9 +213,9 @@
 </details>
 
 ## 📒 릴리즈 노트
-- [v.0.1.0]()
-- [v.0.2.0]()
-- [v.1.0.0]()
+- [v.0.1.0](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-%E2%80%90-v.0.1.0)
+- [v.0.2.0](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-%E2%80%90-v.0.2.0)
+- [v.1.0.0](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8-%E2%80%90-v.1.0.0)
 
 ## 🧑‍🧑‍🧒‍🧒 팀 및 커뮤니티
 <details>
