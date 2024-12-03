@@ -38,37 +38,37 @@
 ### [데이터베이스와 가까워지기](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%99%80-%EA%B0%80%EA%B9%8C%EC%9B%8C%EC%A7%80%EA%B8%B0)
 <details><summary>개발일지 펼쳐보기</summary>
 
-- [[BE: 공통] MySQL 도커 이미지 설정](https://www.notion.so/MySQL-72c287c027b64f0aada743061a5a021a?pvs=4)
-- [[BE: 병우] Clickhouse 톺아보기](https://www.notion.so/Clickhouse-07cc6bb3214d44918d2eb76dd247c5a5?pvs=4)
-- [[BE: 효림] Clickhouse async insert 적용기](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
+- [[BE: 공통] MySQL 도커 이미지 설정](https://www.notion.so/MySQL-72c287c027b64f0aada743061a5a021a)
+- [[BE: 병우] Clickhouse 톺아보기](https://www.notion.so/Clickhouse-07cc6bb3214d44918d2eb76dd247c5a5)
+- [[BE: 효림] Clickhouse async insert 적용기](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928)
 - [[BE: 상진] ClickHouse DAU(아님)테이블 만들고 NameServer에서 갱신하기](https://excellent-way-4c6.notion.site/ClickHouse-DAU-NameServer-f02ed3f11652435e9210011c15a224ba?pvs=74)
-- [[BE: 공통] SSH Tunneling으로 데이터베이스 보안 강화하기 (Deprecated)](https://www.notion.so/DB-SSH-Tunneling-77c91be1292345afbf88f13d9fce14b9?pvs=4)
+- [[BE: 공통] SSH Tunneling으로 데이터베이스 보안 강화하기 (Deprecated)](https://www.notion.so/DB-SSH-Tunneling-77c91be1292345afbf88f13d9fce14b9)
 </details>
 
 ### [네임서버, 어떻게 만들어야 할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%84%A4%EC%9E%84%EC%84%9C%EB%B2%84,-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%A7%8C%EB%93%A4%EC%96%B4%EC%95%BC-%ED%95%A0%EA%B9%8C%3F)
 <details><summary>개발일지 펼쳐보기</summary>
 
-- [[BE: 병우] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51?pvs=4)
-- [[BE: 전체] 네임서버가 프록시서버에게.. 잘 지내니?](https://excellent-way-4c6.notion.site/70cbbebfdfe64daeb886e05708e13911?pvs=4)
-- [[BE: 상진] DAU테이블 만들고 NameServer에서 갱신하기(Deprecated)](https://excellent-way-4c6.notion.site/DAU-NameServer-Deprecated-f02ed3f11652435e9210011c15a224ba?pvs=4)
+- [[BE: 병우] 네임 서버 구현](https://www.notion.so/1a7a3ea0c29142de9a5e75dddccb8f51)
+- [[BE: 전체] 네임서버가 프록시서버에게.. 잘 지내니?](https://excellent-way-4c6.notion.site/70cbbebfdfe64daeb886e05708e13911)
+- [[BE: 상진] DAU테이블 만들고 NameServer에서 갱신하기(Deprecated)](https://excellent-way-4c6.notion.site/DAU-NameServer-Deprecated-f02ed3f11652435e9210011c15a224ba)
 
 </details>
 
 ### [프록시 서버, 그거 어떻게 동작해야 하는데?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%ED%94%84%EB%A1%9D%EC%8B%9C-%EC%84%9C%EB%B2%84,-%EA%B7%B8%EA%B1%B0-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%B4%EC%95%BC-%ED%95%98%EB%8A%94%EB%8D%B0%3F)
 <details><summary>개발일지 펼쳐보기</summary>
 
-- [[BE: 효림]Proxy Server 구축](https://www.notion.so/Proxy-Server-faa55864ad8a4636a6f6313f4b91212f?pvs=21)
-- [[BE: 효림]Proxy Server Logging](https://www.notion.so/Proxy-Server-Logging-13b89a02523e80c5b96fd5ae499c1225?pvs=21)
-- [[BE: 효림]Proxy Server Log Database](https://www.notion.so/Proxy-Server-Log-Database-13b89a02523e80f9a52ec407527bd465?pvs=4)
-- [[BE: 효림]프록시 서버 어떻게 리팩토링 해야할까?](https://excellent-way-4c6.notion.site/14889a02523e806c94d4ce02ea22bbeb?pvs=74)
-- [[BE: 효림]프록시 서버 어떻게 ‘잘’ 리팩토링 할까?](https://excellent-way-4c6.notion.site/14989a02523e8029a2d2d4348b88b483?pvs=74)
+- [[BE: 효림]Proxy Server 구축](https://www.notion.so/Proxy-Server-faa55864ad8a4636a6f6313f4b91212f)
+- [[BE: 효림]Proxy Server Logging](https://www.notion.so/Proxy-Server-Logging-13b89a02523e80c5b96fd5ae499c1225)
+- [[BE: 효림]Proxy Server Log Database](https://www.notion.so/Proxy-Server-Log-Database-13b89a02523e80f9a52ec407527bd465)
+- [[BE: 효림]프록시 서버 어떻게 리팩토링 해야할까?](https://excellent-way-4c6.notion.site/14889a02523e806c94d4ce02ea22bbeb)
+- [[BE: 효림]프록시 서버 어떻게 ‘잘’ 리팩토링 할까?](https://excellent-way-4c6.notion.site/14989a02523e8029a2d2d4348b88b483)
 </details>
 
 ### [부하테스트와 성능 개선에 도전!](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EB%B6%80%ED%95%98%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%99%80-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0%EC%97%90-%EB%8F%84%EC%A0%84!)
 <details><summary>개발일지 펼쳐보기</summary>
 
 - [[BE: 상진] 트래픽 조회 API에 Redis로 캐싱 적용하기](https://excellent-way-4c6.notion.site/API-Redis-26cf556f578741379866bf2d75ebabed)
-- [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
+- [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928)
 </details>
 
 ## 🗄️ 문서 보관함
