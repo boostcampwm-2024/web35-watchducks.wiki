@@ -14,7 +14,7 @@
 - [[BE: 공통] 테스트용 NameServer & ReverseProxyServer 프로토타입](https://www.notion.so/Reverse-Proxy-Server-e6ad312708f24251b0748e56a6cd32a0?pvs=4)
 </details>
 
-### [](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%84%B8%ED%8C%85%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C%3F)
+### [개발 환경과 인프라 세팅하기!](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD%EA%B3%BC-%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0!)
 <details><summary>개발일지 펼쳐보기</summary>
 
 - [[공통] NCloud Server 구축](https://www.notion.so/NCloud-Server-NS-Log-db-Server-Proxy-Server-0ca5728c1e7044db82656fc31588882b?pvs=4)
