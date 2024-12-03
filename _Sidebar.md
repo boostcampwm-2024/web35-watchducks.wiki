@@ -17,9 +17,7 @@
 ### [개발 환경과 인프라 세팅하기!](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD%EA%B3%BC-%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0!)
 <details><summary>개발일지 펼쳐보기</summary>
 
-- [[공통] NCloud Server 구축](https://www.notion.so/NCloud-Server-NS-Log-db-Server-Proxy-Server-0ca5728c1e7044db82656fc31588882b?pvs=4)
 - [[공통] 서버 root 계정 비밀번호 제거](https://www.notion.so/root-8118502d0aa44ef094fe4e1b7b6cfd27?pvs=4)
-- [[공통] NCloud Server 다시 구축하기](https://www.notion.so/NCloud-Server-13489a02523e80b98946d2ecad7806da?pvs=4)
 - [[공통] 원하는 하위 디렉토리만 pull하기](https://www.notion.so/pull-6ad7dbdaf9cf4395bac6e27c10285815?pvs=4)
 - [[BE: 상진] NestJS 개발 환경 구축하기](https://www.notion.so/NestJS-7716a63e605b497ea260c9472c3ff1e5?pvs=4)
 - [[BE: 상진] NestJS 환경에 따른 TypeORM 설정 변경](https://www.notion.so/NestJS-TypeORM-7230297dd8304074b85bbc55c9e37897?pvs=4)
