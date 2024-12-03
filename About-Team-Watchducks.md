@@ -39,7 +39,7 @@
             <td>FE</td>
             <td>BE</td>
         </tr>
-        👩‍💻<tr align="center">
+        <tr align="center">
             <td>ISTJ</td>
             <td>ENFP</td>
             <td>ISFP</td>
