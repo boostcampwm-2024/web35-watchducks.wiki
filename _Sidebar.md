@@ -74,10 +74,9 @@
 - [[BE: 전체] 이래도 안죽어? 부하테스트](https://excellent-way-4c6.notion.site/6a304aaaf71b442098956d2739459928?pvs=74)
 </details>
 
-## 문서 보관함
-
+## 🗄️ 문서 보관함
 <details>
-<summary><h3>📝 회의록</h3></summary>
+<summary><h3>📚 회의록</h3></summary>
 
   <details>
     <summary>1주차</summary>
@@ -112,36 +111,64 @@
 </details>
 
 <details>
-<summary><h3>📝 데일리 스크럼</h3></summary>
+<summary><h3>📆 데일리 스크럼</h3></summary>
 
   <details>
     <summary>1주차</summary>
     <ul>
-      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-23-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/23 그룹 회의</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-28-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/28 그룹 회의</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-29-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/29 그룹 회의</a></li>
-      <li><a href="https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/10-30-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EC%9D%98">10/30 그룹 회의</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/10-29-59995724c09d4d9c857f4cd3d3e48fd3">10/29 데일리 스크럼</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/10-31-76a57c6fc0584f8c97ee645be7fd3558">10/31 데일리 스크럼</a></li>  
     </ul>
   </details>
 
   <details>
     <summary>2주차</summary>
+    <ul>
+      <li><a href="https://excellent-way-4c6.notion.site/10-29-59995724c09d4d9c857f4cd3d3e48fd3">11/04 데일리 스크럼</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-05-3019a05713374e5a9f9102dc95355225">11/05 데일리 스크럼</a></li>  
+      <li><a href="https://excellent-way-4c6.notion.site/11-06-f8266af334ab4b199b938526d8043318">11/06 데일리 스크럼</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-07-e1bbe87bc6254322ae60020df2850141">11/07 데일리 스크럼</a></li>  
+    </ul>
   </details>
 
   <details>
     <summary>3주차</summary>
+    <ul>
+      <li><a href="https://excellent-way-4c6.notion.site/11-11-13a89a02523e80159e07dc179ef9f829">11/11 데일리 스크럼</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-12-c499fabe276d4b3196a7505cfe471d40">11/12 데일리 스크럼</a></li>  
+      <li><a href="https://excellent-way-4c6.notion.site/11-13-13d89a02523e808d9020f1a2f42031fe">11/13 데일리 스크럼</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-14-13e89a02523e8053b8b6f2b2459a5770">11/14 데일리 스크럼</a></li>  
+    </ul>
   </details>
 
   <details>
     <summary>4주차</summary>
+    <ul>
+      <li><a href="https://excellent-way-4c6.notion.site/11-18-14289a02523e80618667ea4c9e939ba3">11/18 데일리 스크럼</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-19-3f3701a3b0034cd5821990df54badf8b">11/19 데일리 스크럼</a></li>  
+      <li><a href="https://excellent-way-4c6.notion.site/11-20-1a628751d3df4e39a2d7c2b986613516">11/20 데일리 스크럼</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-21-6ad833f809204abd84a2ce63b29af9ca">11/21 데일리 스크럼</a></li>  
+    </ul>
   </details>
 
   <details>
     <summary>5주차</summary>
+    <ul>
+      <li><a href="https://excellent-way-4c6.notion.site/11-25-14989a02523e80aeb080f167fb1584c7">11/25 데일리 스크럼</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-26-14a89a02523e807c8fd2f828423e4cdb">11/26 데일리 스크럼</a></li>  
+      <li><a href="https://excellent-way-4c6.notion.site/11-27-14a89a02523e80509c50f040a6c80a94">11/27 데일리 스크럼</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/11-28-b62f807a49d54848aa7683cd3fa7f24a">11/28 데일리 스크럼</a></li>  
+    </ul>
   </details>
 
   <details>
     <summary>6주차</summary>
+    <ul>
+      <li><a href="https://excellent-way-4c6.notion.site/12-02-cb30c94de15c43b78e90917ff512102f">12/03 데일리 스크럼</a></li>
+      <li><a href="https://excellent-way-4c6.notion.site/12-03-15189a02523e809dbfacd887c8e95cc5">12/04 데일리 스크럼</a></li>  
+      <li><a href="">12/05 데일리 스크럼</a></li>
+      <li><a href="">12/06 데일리 스크럼</a></li>  
+    </ul>
   </details>
   
 </details>
@@ -181,6 +208,11 @@
   
 </details>
 
+<details>
+<summary><h3>📝 멘토링 일지</h3></summary>
+- [1주차 공통 멘토링](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+</details>
+
 ## 📒 릴리즈 노트
 - [v.0.1.0]()
 - [v.0.2.0]()
@@ -206,5 +238,3 @@
 - [5주차: 발표자료](https://excellent-way-4c6.notion.site/5-2473de0c17fc446fb39d4f1731767847?pvs=74)
 - [6주차: 최종 발표]
 
-## ✉️ 멘토링 일지
-- [1주차 공통 멘토링](https://github.com/boostcampwm-2024/web35-WatchDucks/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
