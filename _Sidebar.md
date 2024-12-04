@@ -3,7 +3,7 @@
 
 [▶️ 동작 원리](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%E2%96%B6%EF%B8%8F-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)
 
-[🏛️ 아키텍처](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-Watchducks-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%82%98%3F)
+[🏛️ 아키텍처](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
 [🛠️ 기술 스택](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%9B%A0-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
