@@ -1,7 +1,7 @@
 
 ## [🦆 왓치덕스 개요](https://github.com/boostcampwm-2024/web35-watchducks/wiki)
 
-[▶️ 동작 원리]()
+[▶️ 동작 원리](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%E2%96%B6%EF%B8%8F-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)
 
 [🏛️ 아키텍처](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-Watchducks-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%82%98%3F)
 
