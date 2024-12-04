@@ -1,5 +1,5 @@
 
-## [🦆 왓치덕스 개요]()
+## [🦆 왓치덕스 개요](https://github.com/boostcampwm-2024/web35-watchducks/wiki)
 
 [▶️ 동작 원리]()
 
