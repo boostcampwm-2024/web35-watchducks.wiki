@@ -1,15 +1,15 @@
 
 ## [🦆 왓치덕스 개요](https://github.com/boostcampwm-2024/web35-watchducks/wiki)
 
-[▶️ 동작 원리](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%E2%96%B6%EF%B8%8F-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)
+- [▶️ 동작 원리](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%E2%96%B6%EF%B8%8F-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)
 
-[🏛️ 아키텍처](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [🏛️ 아키텍처](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
-[🛠️ 기술 스택](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%9B%A0-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+- [🛠️ 기술 스택](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%9B%A0-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
-[🖋️ 사용 가이드](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [🖋️ 사용 가이드](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
-[❓FAQ](https://github.com/boostcampwm-2024/web35-watchducks/wiki/FAQ)
+- [❓ FAQ](https://github.com/boostcampwm-2024/web35-watchducks/wiki/FAQ)
 
 ## 📚 개발 일지
 ### [우리의 로그시스템은 어떻게 구축해야할까?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%A1%9C%EA%B7%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B5%AC%EC%B6%95%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C%3F)
