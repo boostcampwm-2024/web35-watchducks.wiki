@@ -30,9 +30,8 @@
 `🏛️ Client` : ‘WatchDucks‘서비스를 이용하는 고객이자 Provider Server의 소유자<br/>
 `👨 User` : Client의 Provider Server에 요청을 보내는 사용자
 
-<br>
 
-[🔍 Watchducks의 동작을 더 알아보고 싶다면?](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-Watchducks-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%82%98%3F)
+🔍 Watchducks의 동작을 더 알아보고 싶다면? [🔗 동작원리 바로가기](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%93%88-Watchducks-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%82%98%3F)
 
 <br>
 
