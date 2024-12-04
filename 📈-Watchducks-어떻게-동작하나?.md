@@ -31,46 +31,7 @@ HTTP 요청 모니터링 서비스를 제공합니다.
 - DNS 호스팅 업체에 Watchducks 네임서버를 등록했다면 클라이언트의 도메인은 더 이상 클라이언트 서버의 IP를 응답하지 않습니다. 대신, Watchducks 프록시서버의 IP를 응답합니다.
 - DNS 전파가 완료되었다면 이후 도메인에 대한 모든 요청은 프록시서버로 우회됩니다.
 
-### 📈 동작 원리 흐름도
 
-<img src="https://github.com/user-attachments/assets/bcb7db30-087a-495f-bb74-3e59e75ca813" width="800" alt="WatchDucks Flow">
-
-### 📈 시퀀스 다이어그램
-
-<img src="https://github.com/user-attachments/assets/69c5444f-c4e0-4639-afb2-892e57170961" width="800" alt="WatchDucks Sequence Diagram">
-
-#### 용어 설명
-
-`🏛️ Client` : ‘WatchDucks‘서비스를 이용하는 고객이자 Provider Server의 소유자<br/>
-`👨 User` : Client의 Provider Server에 요청을 보내는 사용자
-
-#### 0. 사전 조건
-
-- `Client`는 상용 DNS 서비스 (Cloudflare, Gabia 등)을 사용해야 합니다. 단, 네임서버 변경을 지원하는 호스팅 업체를 사용해야합니다.
-- `Client`는 HTTPS 통신을 사용해야 하며, 반드시 **프로젝트 등록전 TLS 인증서를 발급받아야합니다.**
-
-#### 1. Client의 프로젝트 등록 `(0)`
-
-- `Client`의 서버 도메인네임과 IP, 메일 주소를 WatchDucks에 등록합니다. 
-- 유효한 프로젝트 정보라면(도메인네임 중복이 없다면) 메일 주소로 WatchDucks의 네임서버 주소를 전송합니다.
-- Client는 발급받은 네임서버를 사용할 도메인의 네임서버로 등록합니다. (기본 제공 네임서버`ex. ns1.gabia.co.kr`에서 와치덕스의 네임서버`ns1.watchducks-ns.site`로 변경)
-
-#### 2. User가 Client에 서비스 요청
-
-- `User`가 `Client`의 서비스를 사용하고자 해당 도메인네임으로 요청을 보내면, DNS는 매핑되어있는 NameServer에 DNS Query를 전송합니다. (UDP 통신) `(1)`, `(2)`
-- WatchDucks의 `Name Server`는 등록되어 있는 도메인네임인지 확인하고, WatchDucks의 `Proxy Server` IP를 응답으로 전송합니다. `(3)`, `(4)`
-- DNS는 `User`의 요청 도메인네임에 대해 `Proxy Server`의 IP를 전송합니다. `(5)`, `(6)`
-
-#### 3. Proxy Server의 요청-응답 포워딩
-
-1. `User`의 요청 헤더에서 Host값(요청 도메인네임)을 통해 매핑된 `Client` 서버 IP로 요청을 전달합니다. `(7)`, `(8)`
-2. 응답받은 `Client`서버의 응답을 `User`에게 전달합니다. `(9)`, `(10)`
-3. 이 과정에서 `요청 경로`, `응답 코드`, `응답 지연시간` 등의 로그를 수집하여 Clickhouse DB에 영속화합니다. `(9.1)`
-
-#### 4. WatchDucks 콘솔
-
-1. 대시보드에서 `Client` 서버들로부터 수집된 로그를 확인할 수 있습니다.
-2. 다른 `Client`(캠퍼)들의 현황을 실시간으로 모니터링 가능합니다.
 
 ### 📈 아키텍처
 
