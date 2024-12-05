@@ -6,3 +6,7 @@
 
 ## :question: HTTPS는 어떻게 지원되나요?
 :speech_balloon: 왓치덕스 네임서버 등록 후 DNS Propagation이 되면 (10분 소요), 왓치덕스 프록시 서버가 캠퍼 여러분의 도메인에 필요한 인증서를 추가로 발급받습니다. 결과적으로 사용자와 왓치덕스 사이에서, 왓치덕스와 캠퍼 사이에서 각각 HTTPS를 사용하게 됩니다.
+
+## :question:왓치덕스 네임서버가 적용되었는지는 어떻게 확인하나요?
+:speech_balloon: DNS 전파가 완료되면, dig 명령어로 확인할 수 있습니다! 아래 예시를 확인해주세요 :)
+<img width="1624" alt="Screenshot 2024-12-04 at 10 53 17 PM" src="https://github.com/user-attachments/assets/50dae83e-1425-4e2a-a646-1ce1214a35ed">
