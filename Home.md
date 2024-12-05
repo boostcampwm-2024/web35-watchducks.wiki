@@ -3,7 +3,7 @@
 <img width="1063" alt="image" src="https://github.com/user-attachments/assets/3845c953-5d2a-4c95-9610-14a67ce85d38">
 
 
-## 🐥 "캠퍼들만을 위한, 설치가 필요 없는 트래픽 분석 플랫폼"
+## 🐥 "캠퍼들만을 위한, 설치가 필요 없는 트래픽 분석 서비스"
 
 와치덕스 (WatchDucks)는 모니터링 한다는 의미의 Watch와 부스트 캠프의 마스코트 부덕(Duck)이의 합성어입니다.
 
