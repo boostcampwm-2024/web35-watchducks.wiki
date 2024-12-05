@@ -1,5 +1,5 @@
 
-## [🦆 왓치덕스 개요](https://github.com/boostcampwm-2024/web35-watchducks/wiki)
+## [🐣 왓치덕스 개요](https://github.com/boostcampwm-2024/web35-watchducks/wiki)
 
 - [💡 설계 아이디어](https://github.com/boostcampwm-2024/web35-watchducks/wiki/%F0%9F%92%A1-%EC%84%A4%EA%B3%84-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4)
 
