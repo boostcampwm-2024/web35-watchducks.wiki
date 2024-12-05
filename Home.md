@@ -1,6 +1,6 @@
 # 왓치덕스 WatchDucks 🐥
 
-<img width="1063" alt="image" src="https://github.com/user-attachments/assets/3845c953-5d2a-4c95-9610-14a67ce85d38">
+<img width="922" alt="image" src="https://github.com/user-attachments/assets/0df5f4b3-06c9-432d-b630-13400704900b">
 
 
 ## 🐥 "캠퍼들만을 위한, 설치가 필요 없는 트래픽 분석 서비스"
