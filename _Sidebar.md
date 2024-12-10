@@ -241,5 +241,5 @@
 
 [5️⃣ 5주차: 발표자료](https://excellent-way-4c6.notion.site/5-2473de0c17fc446fb39d4f1731767847)
 
-[6️⃣ 6주차: 최종 발표](https://excellent-way-4c6.notion.site/3914fee4cc764d91b760f7989ade88ac)
+[6️⃣ 6주차: 최종 발표 ✨](https://github.com/boostcampwm-2024/web35-watchducks/wiki/6%EF%B8%8F%E2%83%A3-6%EC%A3%BC%EC%B0%A8:-%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C)
 
